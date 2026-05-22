@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+data/*.pdf
+data/quarantine/
+.pytest_cache/
+.idea/
+.vscode/
